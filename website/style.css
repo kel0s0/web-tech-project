@@ -2,14 +2,14 @@
         #navbar {
             height: 80px;
             width: 100%;
-            background-color:rgb(228, 223, 197);
+            background-color:#EDBECA;
             align-content: center;
             text-align: center  ;
             
         }
         #navbar a{
-            background-color:rgb(228, 223, 197);
-            color:brown;
+            background-color:#EDBECA;
+            color:#CB7087;
             text-decoration: none;
             font-size: 30px;
             margin-left: 30px;
@@ -18,8 +18,8 @@
             padding: 23px;
         }
         #navbar a:hover {
-            color:rgb(133, 78, 11);
-            background-color: lightgoldenrodyellow;
+            color:#CB7087;
+            background-color: #FFF1E4;
             padding:23px;
         }
    #slider {
@@ -32,24 +32,25 @@
 
 #left {
     background-color: rgb(114, 99, 99);
-    width:60%;
+    width:50%;
     height:400%;
 }
 
 #right {
-    background-color: lightblue;
-    width:40%;
+    background-color: #FFD6DC;
+    width:50%;
 }
 
 #top{
     height: 50%;
     width: 100%;
-    background-color: rgb(247, 232, 138)
+    background-color:#FFD6DC;
 }
 #bottom {
     height:50%;
-    background-color: rgb(167, 197, 167)
+    background-color:#FFF1E4
 }
+
 #feature_product{
     display:flex;
     width:100%;
@@ -70,4 +71,44 @@ border-radius: 5px;
 .prodcut img{
     height:100px;
 }
+.container{
+    background-color:#FFD6DC;
+    height: 500px;
+    width:100%;
+    align-items:center;
+    justify-content:center;
+    display:flex;
+}
+#login_form{
+background-color: antiquewhite;
+width: 300px;
+height:300px;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 3px 4px 15px grey;
+border-top: 5px solid #CB7087;
+}
+#login_form input{
+    margin-top:10px;
+    padding:15px;
+    width: 150px;
+    border-radius: 10px;
+    border: 1px solid;
+}
+#login_form label{
+display:inline-block;
+width: 100px;
+color:#CB7087;
+font-size: 20px;
+}
+#submit_btn{
+    width:50px;
+    background-color: #CB7087;
+    border:1px solid;
+    border-radius: 15px;
+}
+#submit_btn:hover{
+    background-color:#EDBECA ;
+    cursor:pointer;
 
+}
