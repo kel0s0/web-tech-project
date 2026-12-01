@@ -88,14 +88,14 @@ border-radius: 15px;
 box-shadow: 3px 4px 15px grey;
 border-top: 5px solid #CB7087;
 }
-#login_form ,#register_form input{
+#login_form input,#register_form input{
     margin-top:10px;
     padding:15px;
     width: 150px;
     border-radius: 10px;
     border: 1px solid;
 }
-#login_form ,#register_form label{
+#login_form label,#register_form label{
 display:inline-block;
 width: 100px;
 color:#CB7087;
