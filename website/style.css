@@ -79,23 +79,23 @@ border-radius: 5px;
     justify-content:center;
     display:flex;
 }
-#login_form{
+#login_form , #register_form{
 background-color: antiquewhite;
 width: 300px;
-height:300px;
+height:350px;
 padding: 20px;
 border-radius: 15px;
 box-shadow: 3px 4px 15px grey;
 border-top: 5px solid #CB7087;
 }
-#login_form input{
+#login_form ,#register_form input{
     margin-top:10px;
     padding:15px;
     width: 150px;
     border-radius: 10px;
     border: 1px solid;
 }
-#login_form label{
+#login_form ,#register_form label{
 display:inline-block;
 width: 100px;
 color:#CB7087;
@@ -111,4 +111,50 @@ font-size: 20px;
     background-color:#EDBECA ;
     cursor:pointer;
 
+}
+#profile{
+  height: 450px;
+  width: 60%;
+  background-color:#FFD6DC;
+  display: flex;
+}
+#profile_top{
+  height:150px ;
+  width: 100%;
+  display: flex;
+  background-color:#CB7087;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+#profile-top_left{
+ height:200px ;
+ width: 100%;
+  background-color: #EDBECA;
+  align-items: center;
+  justify-content: center;
+
+}
+#profile-top_right{
+width: 40%;
+height: 150px;
+background-color:#EDBECA;
+float:right ;
+}
+
+#profile_pic{
+  width: 40%;
+  height:60%;
+  float: right;
+}
+#profile label{
+color: #FFF1E4;
+}
+#profile input{
+  padding: 12px;
+  margin-top: 15px;
+}
+#profile_bottom{
+  height: 400px;
+  width:60% ;
 }
